@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ChatAuthServiceApplication {
+public class AuthApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(ChatAuthServiceApplication.class, args);
+        SpringApplication.run(AuthApplication.class, args);
     }
 
 }
